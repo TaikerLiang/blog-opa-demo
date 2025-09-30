@@ -1,0 +1,53 @@
+{
+	"folders": {},
+	"connections": {
+		"trino_jdbc-1999311dabd-2635c5db2f02bada": {
+			"provider": "generic",
+			"driver": "trino_jdbc",
+			"name": "Trino@trino-alice",
+			"save-password": true,
+			"configuration": {
+				"url": "jdbc:trino://trino:8080/tpch/tiny",
+				"configurationType": "URL",
+				"type": "dev",
+				"closeIdleConnection": true,
+				"auth-model": "native",
+				"bootstrap": {
+					"autocommit": true
+				}
+			}
+		},
+		"trino_jdbc-19993719a80-2c2639aa2170d280": {
+			"provider": "generic",
+			"driver": "trino_jdbc",
+			"name": "Trino@trino-bob",
+			"save-password": true,
+			"configuration": {
+				"url": "jdbc:trino://trino:8080/tpch/tiny",
+				"configurationType": "URL",
+				"type": "dev",
+				"closeIdleConnection": true,
+				"auth-model": "native",
+				"bootstrap": {
+					"autocommit": true
+				}
+			}
+		}
+	},
+	"connection-types": {
+		"dev": {
+			"name": "Development",
+			"color": "255,255,255",
+			"description": "Regular development database",
+			"auto-commit": true,
+			"confirm-execute": false,
+			"confirm-data-change": false,
+			"smart-commit": false,
+			"smart-commit-recover": true,
+			"auto-close-transactions": true,
+			"close-transactions-period": 1800,
+			"auto-close-connections": true,
+			"close-connections-period": 14400
+		}
+	}
+}
